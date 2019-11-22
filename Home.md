@@ -1,0 +1,4 @@
+How does AwayTake work?
+Let’s assume that you want to compare foods of [nearby restaurants](https://play.google.com/store/apps/details?id=com.saawaytake.awaytake) around Wall Markt ie. Wallmart:
+1. Text the name of the food that you desire to eat out (Burger, pizza, taco, burrito, sushi, lahmacun); share or specify your location and press ‘’Search Food’’ button.
+2. AwayTake lists all restaurant foods near you according to food price, food specific rating & distance so that you can decide your ideal restaurant food in terms of price, food specific rating and distance. You can view all foods in [nearby restaurants](https://play.google.com/store/apps/details?id=com.saawaytake.awaytake) with their prices and food item specific ratings on map too.
